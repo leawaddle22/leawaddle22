@@ -1,4 +1,3 @@
-## Hi there 👋 
 <h1 align="center">Hi, I'm Lea!! 👋</h1>
 <h3 align="center">Computer Science Student | Aspiring Developer</h3>
 
@@ -63,6 +62,9 @@
   <a href="https://github.com/leawaddle22">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+   <a href="mailto:jlearivera@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 </p>
 
 ---
