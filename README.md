@@ -25,15 +25,15 @@
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">Project One</h3>
+      <h3 align="center">SortLab</h3>
       <p align="center">
-        Project description goes here.
+      An interactive 3D system that helps students understand how sorting algorithms work through visual demonstrations.
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">Project Two</h3>
+      <h3 align="center">Pawvera</h3>
       <p align="center">
-        Project description goes here.
+        Personal family app for managing family information, keeping track of our dogs, and storing important memories and records in one place. (Work in Progress)
       </p>
     </td>
   </tr>
